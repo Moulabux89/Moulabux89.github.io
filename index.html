@@ -132,9 +132,9 @@ footer{padding:32px 0 48px;border-top:1px solid var(--rule);color:var(--muted);f
     <h2>AI Ecommerce Marketing Agency</h2>
     <p class="sub">A SaaS backend where a central &ldquo;Marketing CEO&rdquo; plans marketing tasks for each client business and hands them to specialised agents. Anything that spends money or publishes content needs a person to approve it first.</p>
     <div class="facts">
-      <div><b>72</b><span>automated tests, passing on SQLite and PostgreSQL</span></div>
+      <div><b>75</b><span>automated tests, passing on SQLite and PostgreSQL</span></div>
       <div><b>8</b><span>agents: SEO, social, content, competitors, ads, acquisition, analytics, growth</span></div>
-      <div><b>0</b><span>real AI model answers so far. Agents use a labelled placeholder model for now</span></div>
+      <div><b>1</b><span>real AI answer from a free local model (Ollama, llama3.2:3b) on my own computer. Other agents still use a labelled placeholder model</span></div>
     </div>
     <p class="honest">Built with Claude as an AI coding assistant. I run and test it on my own computer. Version 0.3, in development.</p>
     <p style="margin:24px 0 0"><a class="btn" href="https://github.com/Moulabux89/ai-marketing-agency">View the source on GitHub</a></p>
@@ -154,6 +154,8 @@ footer{padding:32px 0 48px;border-top:1px solid var(--rule);color:var(--muted);f
           <li>CEO planner: 9 starter tasks per business</li>
           <li>Retries, approvals, monthly AI budget per client, cost and token records</li>
           <li>Model fallback: if one AI model fails, the next one in the list is tried</li>
+          <li>Free local AI with Ollama: a real task run on my own computer with llama3.2:3b, recorded in the usage report at a cost of 0</li>
+          <li>Tasks left half-done by a crash or power cut can run again after 10 minutes</li>
           <li>SEO audit of one web page: title, description, headings, image alt text, HTTPS, speed, robots.txt, sitemap, with a score and advice. Needs no AI model. Run on my own computer against example.com on 3 Dec 2026: it completed with a score of 60/100 and a list of issues with advice</li>
           <li>Safe website fetching: blocks private and internal addresses, checks every redirect</li>
         </ul>
@@ -163,7 +165,7 @@ footer{padding:32px 0 48px;border-top:1px solid var(--rule);color:var(--muted);f
         <ul>
           <li>Trying the SEO audit on more real websites (so far run on example.com only)</li>
           <li>More agents that do real work: keywords, product descriptions</li>
-          <li>Free local AI with Ollama: provider code written and tested against a simulated Ollama server, not yet tried with a real model</li>
+          <li>More agents that use the local AI model, with a human reading every answer before it goes to a client. The small model can state wrong facts</li>
           <li>Paid AI providers behind the same gateway, if needed later</li>
           <li>Docker setup (written, not yet run). The GitHub Actions CI runs the tests on every push and has passed</li>
         </ul>
@@ -185,7 +187,7 @@ footer{padding:32px 0 48px;border-top:1px solid var(--rule);color:var(--muted);f
     <h2>Architecture</h2>
     <p class="sub">Solid lines exist today. Dashed lines are planned.</p>
     <div class="diagram">
-      <svg viewBox="0 0 900 300" role="img" aria-label="Client calls the FastAPI backend, which stores data in PostgreSQL and uses the Marketing CEO, eight agents and an AI gateway that today calls a placeholder model. A dashboard, background workers and real AI providers are planned.">
+      <svg viewBox="0 0 900 300" role="img" aria-label="Client calls the FastAPI backend, which stores data in PostgreSQL and uses the Marketing CEO, eight agents and an AI gateway that calls Ollama (local AI) or a placeholder model. A dashboard, background workers and real AI providers are planned.">
         <defs>
           <marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ink)"/></marker>
           <marker id="hp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--plan)"/></marker>
@@ -218,7 +220,7 @@ footer{padding:32px 0 48px;border-top:1px solid var(--rule);color:var(--muted);f
     <h2>Technology used in this project</h2>
     <p class="sub">Only what is in the code today.</p>
     <ul class="stack">
-      <li>Python 3.13</li><li>FastAPI</li><li>Pydantic</li><li>SQLAlchemy</li><li>Alembic migrations</li><li>PostgreSQL</li><li>SQLite (local)</li><li>pytest</li><li>bcrypt and JWT</li><li>HTML parsing (Python standard library)</li><li>Ollama client (local AI, in testing)</li><li>httpx</li><li>Swagger / OpenAPI docs</li>
+      <li>Python 3.13</li><li>FastAPI</li><li>Pydantic</li><li>SQLAlchemy</li><li>Alembic migrations</li><li>PostgreSQL</li><li>SQLite (local)</li><li>pytest</li><li>bcrypt and JWT</li><li>HTML parsing (Python standard library)</li><li>Ollama (local AI)</li><li>httpx</li><li>Swagger / OpenAPI docs</li>
     </ul>
     <p class="caption" style="margin-top:20px">Add other skills only when you can show work that uses them.</p>
   </section>
@@ -234,7 +236,7 @@ footer{padding:32px 0 48px;border-top:1px solid var(--rule);color:var(--muted);f
     </dl>
   </section>
   </main>
-  <footer>Last updated 3 December 2026.</footer>
+  <footer>Last updated 5 December 2026.</footer>
 </div>
 </body>
 </html>
