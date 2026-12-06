@@ -132,7 +132,7 @@ footer{padding:32px 0 48px;border-top:1px solid var(--rule);color:var(--muted);f
     <h2>AI Ecommerce Marketing Agency</h2>
     <p class="sub">A SaaS backend where a central &ldquo;Marketing CEO&rdquo; plans marketing tasks for each client business and hands them to specialised agents. Anything that spends money or publishes content needs a person to approve it first.</p>
     <div class="facts">
-      <div><b>83</b><span>automated tests, passing on SQLite and PostgreSQL</span></div>
+      <div><b>85</b><span>automated tests, passing on SQLite and PostgreSQL</span></div>
       <div><b>8</b><span>agents: SEO, social, content, competitors, ads, acquisition, analytics, growth</span></div>
       <div><b>6</b><span>real AI calls from a free local model (Ollama, llama3.2:3b) on my own computer, as recorded in my usage report at a cost of 0. Agents without their own tools still use a labelled placeholder model</span></div>
     </div>
@@ -156,6 +156,7 @@ footer{padding:32px 0 48px;border-top:1px solid var(--rule);color:var(--muted);f
           <li>Model fallback: if one AI model fails, the next one in the list is tried</li>
           <li>Free local AI with Ollama: a real task run on my own computer with llama3.2:3b, recorded in the usage report at a cost of 0</li>
           <li>Tasks left half-done by a crash or power cut can run again after 10 minutes</li>
+          <li>Competitor comparison: audits my client's page and up to 3 competitor pages with the same checklist and shows the scores side by side. It reads real pages and uses no AI model. It waits for a person to approve it. I ran it once on a real shop page against one competitor page: 83/100 against 94/100. It compares one page each with my own checklist, not Google rankings, traffic or keywords</li>
           <li>Social media calendar agent: drafts 1 to 14 days of post ideas and captions for Facebook or Instagram from facts I give. It never posts. The first prompt let the model invent a workshop and "traditional" claims, so I tightened the rules and the code now cuts the plan to the days asked. The second real run stayed with the facts I gave. The captions are plain and repetitive, because the model is small</li>
           <li>Final approval for drafts: product and social drafts stop at "awaiting review" until an owner or admin approves or rejects them. Tested, including that a draft cannot be approved twice</li>
           <li>Product descriptions agent: from the facts I give for up to 5 products, the local model (Ollama) writes a draft. It is never published. In my first real run it added one detail I had not given ("traditional style"), so every draft must be checked by a person before use</li>
@@ -166,7 +167,7 @@ footer{padding:32px 0 48px;border-top:1px solid var(--rule);color:var(--muted);f
       <div>
         <h3><span class="dot wait"></span>In development</h3>
         <ul>
-          <li>Trying the SEO audit on more real websites (so far run on example.com only)</li>
+          <li>Trying the SEO audit on more real websites (so far example.com and one real shop page)</li>
           <li>More agents that do real work: keywords, product descriptions</li>
           <li>More agents that use the local AI model, with a human reading every answer before it goes to a client. The small model can state wrong facts</li>
           <li>Paid AI providers behind the same gateway, if needed later</li>
