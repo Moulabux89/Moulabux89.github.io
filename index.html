@@ -132,7 +132,7 @@ footer{padding:32px 0 48px;border-top:1px solid var(--rule);color:var(--muted);f
     <h2>AI Ecommerce Marketing Agency</h2>
     <p class="sub">A SaaS backend where a central &ldquo;Marketing CEO&rdquo; plans marketing tasks for each client business and hands them to specialised agents. Anything that spends money or publishes content needs a person to approve it first.</p>
     <div class="facts">
-      <div><b>89</b><span>automated tests, passing on SQLite and PostgreSQL</span></div>
+      <div><b>94</b><span>automated tests, passing on SQLite and PostgreSQL</span></div>
       <div><b>8</b><span>agents: SEO, social, content, competitors, ads, acquisition, analytics, growth</span></div>
       <div><b>6</b><span>real AI calls from a free local model (Ollama, llama3.2:3b) on my own computer, as recorded in my usage report at a cost of 0. Agents without their own tools still use a labelled placeholder model</span></div>
     </div>
@@ -156,6 +156,7 @@ footer{padding:32px 0 48px;border-top:1px solid var(--rule);color:var(--muted);f
           <li>Model fallback: if one AI model fails, the next one in the list is tried</li>
           <li>Free local AI with Ollama: a real task run on my own computer with llama3.2:3b, recorded in the usage report at a cost of 0</li>
           <li>Tasks left half-done by a crash or power cut can run again after 10 minutes</li>
+          <li>Whole-site SEO audit: checks the home page and up to 9 more pages found on it or in its sitemap (product pages first), gives each page a score, lists the problems that repeat on several pages and produces a printable report. It reads real pages and uses no AI model. It checks basic on-page SEO only, not Google rankings, keywords, backlinks or traffic. Run on my own computer on 9 Dec 2026 against a real Shopify store, with the owner's permission: 5 pages (the home page and 4 product pages) averaged 76/100. The home page scored 83, two product pages scored 90 and two scored 58, so one report shows which pages need work first</li>
           <li>Ads proposal agent: writes a proposal (goal, who to show the ad to, two ad ideas, what to measure, questions for the owner) from a platform, a budget and facts I give. It only proposes: it spends nothing and launches nothing, and it waits for a person to approve. The daily budget is calculated by code, not by the AI. In my first real run the model added two things I had not given ("unique" and "clothing"), which is why the review step exists</li>
           <li>Review flags: when an AI draft contains risky words I did not give it (such as unique, premium, traditional, workshop, discount), the code lists them in the result so the reviewer checks those first. It only checks a fixed list of words, so it does not prove a draft is correct</li>
           <li>Competitor comparison: audits my client's page and up to 3 competitor pages with the same checklist and shows the scores side by side. It reads real pages and uses no AI model. It waits for a person to approve it. I ran it once on a real shop page against one competitor page: 83/100 against 94/100. It compares one page each with my own checklist, not Google rankings, traffic or keywords</li>
@@ -169,7 +170,7 @@ footer{padding:32px 0 48px;border-top:1px solid var(--rule);color:var(--muted);f
       <div>
         <h3><span class="dot wait"></span>In development</h3>
         <ul>
-          <li>Trying the SEO audit on more real websites (so far example.com and one real shop page)</li>
+          <li>Trying the SEO audit on more real websites (so far example.com and one real Shopify store)</li>
           <li>More agents that do real work: keywords, product descriptions</li>
           <li>More agents that use the local AI model, with a human reading every answer before it goes to a client. The small model can state wrong facts</li>
           <li>Paid AI providers behind the same gateway, if needed later</li>
